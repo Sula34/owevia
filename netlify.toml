@@ -1,0 +1,52 @@
+# OWEVIA public legal site — Netlify deploys from repo root.
+
+[build]
+  base = "website"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms"
+  to = "/terms/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq"
+  to = "/faq/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/support"
+  to = "/support/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how"
+  to = "/how/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/plans"
+  to = "/plans/"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

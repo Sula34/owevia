@@ -31,7 +31,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# local build / QA artifacts (never ship to EAS)
+.tmp/
 
 # typescript
 *.tsbuildinfo
@@ -41,3 +45,13 @@ example
 # generated native folders
 /ios
 /android
+
+# local supabase CLI state
+supabase/.temp/
+
+# website build output
+website/dist/
+
+# python cache
+__pycache__/
+*.pyc

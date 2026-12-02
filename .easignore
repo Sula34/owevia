@@ -1,0 +1,19 @@
+# Keep EAS archives small — native folders are generated on the build server
+.easignore
+.git/
+.expo/
+.tmp/
+.vscode/
+.claude/
+.cursor/
+ios/
+android/
+dist/
+web-build/
+website/
+node_modules/
+*.md
+AGENTS.md
+CLAUDE.md
+LICENSE
+example/
